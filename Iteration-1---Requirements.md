@@ -1,6 +1,6 @@
 ## Team Members:
 
-İrem Kaymakçılar , Hümeyra Ünal , Ebru Damla Parlak , Berkay Ekebaş
+İrem Kaymakçılar , Hümeyra Ünal , Damla Ebru Parlak , Berkay Ekebaş
 
 ## Table of Contents:
 
