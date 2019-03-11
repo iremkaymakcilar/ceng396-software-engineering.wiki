@@ -19,6 +19,8 @@
 <h3 id="vision-statement">Vision Statement</h3>
 
 Our aim is to create a mobile application for all university students but mostly the students with limited budget. The applications' main goal is selling and purchasing necessary goods for students needs in the process of their edicational life.
+Most of the purchased materials are thrown aside without using properly. With this app, the seller will be able to sell goods that has remain unsold, and the students will be able to buy their needs for cheaper price.
+Users who reached an agreement, meet in a prearranged common place and exchange the goods. The users can use message feature of the application to interract with each other. This way, the students in the same university will be in touch with one another.
 
 <h3 id="feature-list">Feature List</h3>
 
