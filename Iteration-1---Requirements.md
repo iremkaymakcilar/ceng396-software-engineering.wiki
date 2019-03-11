@@ -4,7 +4,7 @@
 
 ## Table of Contents:
 
-* Vision Statement
+<a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-1---Requirements#vision-statement">Vision Statement</a>
 * Feature List
 * Domain Analysis
 * UI Sketches
