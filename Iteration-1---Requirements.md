@@ -16,4 +16,4 @@
 
 <li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-1---Requirements#vision-statement">Architecture</a></li> 
 
-<a id="user-content-vision-statement" class="anchor" href="#vision-statement" aria-hidden="true">Vision Statement:</a>
+<h3 id="vision-statement">Vision Statement</h3>
