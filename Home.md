@@ -1,1 +1,1 @@
-Welcome to the ceng396-software-engineering wiki!
+Welcome to our CENG 396 Software Engineering course Project!
