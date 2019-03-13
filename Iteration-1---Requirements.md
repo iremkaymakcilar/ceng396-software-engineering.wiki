@@ -24,6 +24,10 @@ Users who reached an agreement, meet in a prearranged common place and exchange 
 
 <h3 id="feature-list">Feature List</h3>
 
+* **Registration System** 
+   <ul>In registration system you have to fill some necessary informations to use this program, such as name, surname, school, faculty and school email. For safety, you must verify your email address.</ul>
+
+
 <h3 id="domain-analysis">Domain Analysis</h3>
 
 <h3 id="sketches">UI Sketches</h3>
