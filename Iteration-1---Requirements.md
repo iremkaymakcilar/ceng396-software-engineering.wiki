@@ -26,7 +26,14 @@ Users who reached an agreement, meet in a prearranged common place and exchange 
 
 * **Registration System** <ul>In registration system you have to fill some necessary informations to use this program, such as name, surname, school, faculty and school email. For safety, you must verify your email address.
 </ul>
+* **Personalized Profile Page** <ul>The user can add a profile photo, change password and view some specific options.</ul>
 
+*  **Suggest System** <ul>Suggest systems' first aim is to show items which are recently uploaded to the app by students who are in the same university.</ul>
+
+* **Filtering the search** <ul>The user can search for a specific item by filtering, in order to restrict their search for
+certain properties of an item. For example the user can clarify the school of the sellers' or if the seller is open to exchange of items whether or not. </ul>
+
+* **Adding new item** <ul>The user can add item to app with image of the product, its' information and description thus the purchaser can get some information before buying the product. </ul>
 
 <h3 id="domain-analysis">Domain Analysis</h3>
 
