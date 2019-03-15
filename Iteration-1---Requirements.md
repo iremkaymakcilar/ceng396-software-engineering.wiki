@@ -56,3 +56,5 @@ Our application is an online shop especially developed for university students. 
 <h3 id="use-cases">Key Use Cases</h3>
 
 <h3 id="architecture">Architecture</h3>
+
+In this project we planned to use Flutter. Flutter is an open source mobile development framework created by Google. In this framework we use Dark language which can compile to run on both Android and IOS.
