@@ -53,6 +53,21 @@ Our application is an online shop especially developed for university students. 
 
 <h3 id="sketches">UI Sketches</h3>
 
+<img src="https://user-images.githubusercontent.com/38735984/54459940-2fcba180-4779-11e9-96a1-dce097efacaa.JPG" alt="">
+
+<img src="https://user-images.githubusercontent.com/38735984/54459956-365a1900-4779-11e9-905b-789dd0b2d614.JPG" alt="">
+
+<img src="https://user-images.githubusercontent.com/38735984/54459958-3823dc80-4779-11e9-91e7-44b57a2ff481.JPG" alt="">
+
+<img src="https://user-images.githubusercontent.com/38735984/54459960-39550980-4779-11e9-9bce-3bd12d2b6d1e.JPG" alt="">
+
+<img src="https://user-images.githubusercontent.com/38735984/54459963-3b1ecd00-4779-11e9-8599-20a07cb55dc4.JPG" alt="">
+
+<img src="https://user-images.githubusercontent.com/38735984/54459966-3ce89080-4779-11e9-8461-287564e3d7d7.JPG" alt="">
+
+<img src="https://user-images.githubusercontent.com/38735984/54459968-3e19bd80-4779-11e9-814e-b39da93cba99.JPG" alt="">
+
+
 <h3 id="use-cases">Key Use Cases</h3>
 
 <h3 id="architecture">Architecture</h3>
