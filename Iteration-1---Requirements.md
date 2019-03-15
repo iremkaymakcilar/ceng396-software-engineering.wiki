@@ -46,7 +46,8 @@ Our application is an online shop especially developed for university students. 
 
 <h3 id="uml">UML Use Case Diagram</h3>
 
-<img src="https://github.com/jhu-oose/2018-group-21/raw/master/UI_sketches/396.png" alt="">
+<img src="![396](https://user-images.githubusercontent.com/38735984/54446584-f16dbc80-474f-11e9-9306-99a8df43381d.png)
+" alt="">
 
 <h3 id="sketches">UI Sketches</h3>
 
