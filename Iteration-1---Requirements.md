@@ -1,9 +1,9 @@
 ## Team Members:
 
-*İrem Kaymakçılar     c1611036@student.cankaya.edu.tr
-*Hümeyra Ünal         c1611060@student.cankaya.edu.tr
-*Damla Ebru Parlak    c1511047@student.cankaya.edu.tr
-*Berkay Ekebaş        c1611017@student.cankaya.edu.tr
+* İrem Kaymakçılar     c1611036@student.cankaya.edu.tr
+* Hümeyra Ünal         c1611060@student.cankaya.edu.tr
+* Damla Ebru Parlak    c1511047@student.cankaya.edu.tr
+* Berkay Ekebaş        c1611017@student.cankaya.edu.tr
 
 ## Table of Contents:
 
