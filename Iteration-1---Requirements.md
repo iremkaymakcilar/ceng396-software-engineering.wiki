@@ -10,6 +10,8 @@
 
 <li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-1---Requirements#domain-analysis">Domain Analysis</a></li>
 
+<li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-1---Requirements#uml">UML Use Case Diagram</a></li>
+
 <li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-1---Requirements#sketches">UI Sketches</a></li>
 
 <li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-1---Requirements#use-cases">Key Use Cases</a></li>
@@ -41,6 +43,8 @@ certain properties of an item. For example the user can clarify the school of th
 <h3 id="domain-analysis">Domain Analysis</h3>
 
 Our application is an online shop especially developed for university students. These students can be from any university, faculty or department. While using this application, they will be able to both buy and sell the necessary goods for their school and personal lives.Also, buying items sold by other students will be financially profitable for students who have a limited budget. By searching they will find what they're looking for among the specific categories (the type of item, exchangeable items , sellers’ school,etc.).Users will be able to skim over the newly added items and even bargain with the sellers via message panel.When they sign up they need to enter the required informations. With this information in mind, the application will show the products that are suitable for the user on the homepage.
+
+<h3 id="uml">UML Use Case Diagram</h3>
 
 <h3 id="sketches">UI Sketches</h3>
 
