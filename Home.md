@@ -1,1 +1,1 @@
-Welcome to our CENG 396 Software Engineering course Project!ik
+Welcome to our CENG 396 Software Engineering course Project!
