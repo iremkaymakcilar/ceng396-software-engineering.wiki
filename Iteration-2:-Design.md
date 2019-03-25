@@ -49,7 +49,7 @@ Our application is an online shop especially developed for university students. 
 
 <h3 id="uml">UML Use Case Diagram</h3>
 
-<img src="https://user-images.githubusercontent.com/38735984/54446584-f16dbc80-474f-11e9-9306-99a8df43381d.png" alt="">
+<img src="https://user-images.githubusercontent.com/48918029/54955667-fe17bf00-4f5e-11e9-845b-022319243483.png" alt="">
 
 <h3 id="sketches">UI Sketches</h3>
 
