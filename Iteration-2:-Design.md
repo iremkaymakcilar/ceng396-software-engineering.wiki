@@ -7,7 +7,7 @@
 
 ## Table of Contents:
 
-<li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-1---Requirements#vision-statement">Vision Statement</a></li>
+<li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-1---Design#vision-statement">Vision Statement</a></li>
 
 <li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-1---Requirements#feature-list">Feature List</a></li>
 
