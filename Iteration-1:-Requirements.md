@@ -17,7 +17,7 @@
 
 <li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-1:-Requirements#sketches">UI Sketches</a></li>
 
-<li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-1:-Requirements#use-case">Key Use Cases</a></li>
+<li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-1:-Requirements#use-cases">Key Use Cases</a></li>
 
 <li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-1:-Requirements#architecture">Architecture</a></li> 
 
@@ -68,7 +68,7 @@ Our application is an online shop especially developed for university students. 
 <img src="https://user-images.githubusercontent.com/38735984/54459968-3e19bd80-4779-11e9-814e-b39da93cba99.JPG" alt="">
 
 
-<h3 href="#use-case" id="use-cases">Key Use Cases</h3>
+<h3 id="use-cases">Key Use Cases</h3>
 
 **Record**
 * User registers to the application
