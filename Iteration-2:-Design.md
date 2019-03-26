@@ -7,19 +7,19 @@
 
 ## Table of Contents:
 
-<li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-1---Design#vision-statement">Vision Statement</a></li>
+<li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-2:-Design#vision-statement">Vision Statement</a></li>
 
-<li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-1---Requirements#feature-list">Feature List</a></li>
+<li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-2:-Design#feature-list">Feature List</a></li>
 
-<li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-1---Requirements#domain-analysis">Domain Analysis</a></li>
+<li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-2:-Design#domain-analysis">Domain Analysis</a></li>
 
-<li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-1---Requirements#uml">UML Use Case Diagram</a></li>
+<li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-2:-Design#uml">UML Use Case Diagram</a></li>
 
-<li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-1---Requirements#sketches">UI Sketches</a></li>
+<li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-2:-Design#sketches">UI Sketches</a></li>
 
-<li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-1---Requirements#use-cases">Key Use Cases</a></li>
+<li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-2:-Design#use-cases">Key Use Cases</a></li>
 
-<li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-1---Requirements#architecture">Architecture</a></li> 
+<li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-2:-Design#architecture">Architecture</a></li> 
 
 <h3 id="vision-statement">Vision Statement</h3>
 
