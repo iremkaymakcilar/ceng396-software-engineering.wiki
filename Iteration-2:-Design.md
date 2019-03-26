@@ -32,7 +32,7 @@ Users who reached an agreement, meet in a prearranged common place and exchange 
 * **Registration System** <ul>In registration system you have to fill some necessary informations to use this program, such as name, surname, school, faculty and school email. For safety, you must verify your email address.
 </ul>
 
-*  **Personalized Profile Page** <ul>The user can add a profile photo, change password and view some specific options.</ul>
+*  **Personalized Profile Page** <ul>User can easily create your personal profile.User can put your own photo.You must create a real name with the surname.These are important for buyers. If user you want to change your password, user can easily access the password section.The user can add a profile photo, change the password, and view some special options.</ul>
 
 *  **Suggest System** <ul>Suggest systems' first aim is to show items which are recently uploaded to the app by students who are in the same university.</ul>
 
@@ -87,6 +87,14 @@ Our application is an online shop especially developed for university students. 
 * User enters to the message part
 * User speaks with the owner
 * User can get detailed information about the product
+
+**Product Upload**
+* User must enter the product insertion section
+* User should take photo of product
+* User's photo should cover all  product
+* User should avoid shadow, scratches or similar situations
+* User should provide detailed information about the product
+
 
 <h3 id="architecture">Architecture</h3>
 
