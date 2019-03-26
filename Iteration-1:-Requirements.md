@@ -9,17 +9,17 @@
 
 <li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-1:-Requirements#vision-statement">Vision Statement</a></li>
 
-<li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-1---Requirements#feature-list">Feature List</a></li>
+<li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-1:-Requirements#feature-list">Feature List</a></li>
 
-<li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-1---Requirements#domain-analysis">Domain Analysis</a></li>
+<li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-1:-Requirements#domain-analysis">Domain Analysis</a></li>
 
-<li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-1---Requirements#uml">UML Use Case Diagram</a></li>
+<li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-1:-Requirements#uml">UML Use Case Diagram</a></li>
 
-<li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-1---Requirements#sketches">UI Sketches</a></li>
+<li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-1:-Requirements#sketches">UI Sketches</a></li>
 
-<li><a href="use-case">Key Use Cases</a></li>
+<li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-1:-Requirements#use-case">Key Use Cases</a></li>
 
-<li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-1---Requirements#architecture">Architecture</a></li> 
+<li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-1:-Requirements#architecture">Architecture</a></li> 
 
 <h3 id="vision-statement">Vision Statement</h3>
 
