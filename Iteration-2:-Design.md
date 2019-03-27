@@ -112,8 +112,6 @@ In this project we planned to use Flutter. Flutter is an open source mobile deve
 
 <h3>Deployment: </h3>
 
-* Android Emulator
-
 * Google Play Store
 
 * App Store
