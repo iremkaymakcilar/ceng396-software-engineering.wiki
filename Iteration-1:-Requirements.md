@@ -93,11 +93,19 @@ Our application is an online shop especially developed for university students. 
 In this project we planned to use Flutter. Flutter is an open source mobile development framework created by Google. In this framework we use Dark language which can compile to run on both Android and IOS.
 
 <h3>Backend : </h3>
+
 * Dart
+
 <h3>Frontend: </h3>
+
 * Flutter
+
 * Android Studio
+
 <h3>Deployment: </h3>
+
 * Android Emulator
+
 * Google Play Store
+
 * App Store
