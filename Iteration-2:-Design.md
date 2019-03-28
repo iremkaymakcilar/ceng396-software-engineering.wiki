@@ -19,6 +19,8 @@
 
 <li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-2:-Design#use-cases">Key Use Cases</a></li>
 
+<li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-2:-Design#class-diagram">UML Class Diagram</a></li>
+
 <li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-2:-Design#architecture">Architecture</a></li> 
 
 <h3 id="vision-statement">Vision Statement</h3>
@@ -94,6 +96,9 @@ Our application is an online shop especially developed for university students. 
 * User's photo should cover all  product
 * User should avoid shadow, scratches or similar situations
 * User should provide detailed information about the product
+
+<h3 id="class-diagram">UML Class Diagram</h3>
+
 
 
 <h3 id="architecture">Architecture</h3>
