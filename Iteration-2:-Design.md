@@ -23,6 +23,8 @@
 
 <li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-2:-Design#architecture">Architecture</a></li> 
 
+<li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-2:-Design#code">Initial Code</a></li>
+
 <h3 id="vision-statement">Vision Statement</h3>
 
 Our aim is to create a mobile application for all university students but mostly the students with limited budget. The applications' main goal is selling and purchasing necessary goods for students needs in the process of their edicational life.
@@ -120,3 +122,5 @@ In this project we planned to use Flutter. Flutter is an open source mobile deve
 * Google Play Store
 
 * App Store
+
+<h3 id="code">Initial Code</h3>
