@@ -101,7 +101,7 @@ Our application is an online shop especially developed for university students. 
 
 <h3 id="class-diagram">UML Class Diagram</h3>
 
-
+<li><a href="http://tinypic.com?ref=5kk8w6" target="_blank"><img src="http://i67.tinypic.com/5kk8w6.png" border="0" alt="Image and video hosting by TinyPic"></a></li>
 
 <h3 id="architecture">Architecture</h3>
 
