@@ -1,12 +1,15 @@
 <h2>Requirements Analysis Document (RAD)</h2>
-
-1. Introduction
- i. Purpose of the system
- ii. Scope of the system
-* Objectives and success criteria of the project
-* Definitions, acronyms, and abbreviations
-* References
-* Overview
+<ol>
+<li>"Introduction"
+<ol>
+<li>Purpose of the system</li>
+<li>Scope of the system</li>
+<li>Objectives and success criteria of the project</li>
+<li>Definitions, acronyms, and abbreviations</li>
+<li>References</li>
+<li>Overview</li>
+</ol>
+</li>
 2. Current system
 3. Proposed system
 * Overview
@@ -27,3 +30,4 @@ Object model
 Dynamic model
 User interface—navigational patand screen mock-ups
 4. Glossary
+</ol>
