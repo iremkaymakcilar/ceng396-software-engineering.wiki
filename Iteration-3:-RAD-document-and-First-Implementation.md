@@ -1,6 +1,6 @@
 <h2>Requirements Analysis Document (RAD)</h2>
 <ol>
-<li>"Introduction"
+<li>Introduction
 <ol>
 <li>Purpose of the system</li>
 <li>Scope of the system</li>
