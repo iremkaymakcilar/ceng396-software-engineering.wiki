@@ -1,3 +1,5 @@
+<h2>Requirements Analysis Document (RAD)</h2>
+
 1. Introduction
  i. Purpose of the system
  ii. Scope of the system
