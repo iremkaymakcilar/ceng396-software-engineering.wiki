@@ -11,7 +11,10 @@ This application will provide students to meet with other students that will hel
 <li><b>Definitions, acronyms, and abbreviations</b></li>
 
 <li><b>References</b></li>
+<a href="https://www.youtube.com/watch?v=5rtujDjt50I&list=PLlxmoA0rQ-LyHW9voBdNo4gEEIh0SjG-q">Dart Tutorial</a>
 <a href="https://flutter.dev/docs/development/ui/widgets">Flutters' Official Documentation</a>
+<a href="https://www.udemy.com/learn-flutter-dart-to-build-ios-android-apps/learn/v4/overview">Flutter Tutorial in Udemy I</a>
+<a href="https://www.udemy.com/flutter-dart-the-complete-flutter-app-development-course/learn/v4/overview">Flutter Tutorial in Udemy II</a>
 <li><b>Overview</b></li>
 </ol>
 </li>
