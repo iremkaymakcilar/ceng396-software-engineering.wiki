@@ -1,6 +1,6 @@
 <h2>Requirements Analysis Document (RAD)</h2>
 <ol>
-<li>**Introduction**
+<li><b>Introduction</b>
 <ol>
 <li>**Purpose of the system**</li>
 The purpose of this system is to create a mobile application for all university students to be able to buy or sell necessary equipments, notes, books etc. The purchaser will be able to buy needed materials for a reasonable price or exchange goods with each other.
@@ -40,6 +40,4 @@ This application will provide students to meet with other students that will hel
 <li>**User interface—navigational patand screen mock-ups**</li>
 </ol>
 <li>Glossary</li>
-<ol>AA
-</ol>
 </ol>
