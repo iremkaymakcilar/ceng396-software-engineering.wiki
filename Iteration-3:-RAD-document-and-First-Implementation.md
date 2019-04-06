@@ -15,6 +15,7 @@ This application will provide students to meet with other students that will hel
 <a href="https://flutter.dev/docs/development/ui/widgets">Flutters' Official Documentation</a><br>
 <a href="https://www.udemy.com/learn-flutter-dart-to-build-ios-android-apps/learn/v4/overview">Flutter Tutorial in Udemy I</a><br>
 <a href="https://www.udemy.com/flutter-dart-the-complete-flutter-app-development-course/learn/v4/overview">Flutter Tutorial in Udemy II</a><br>
+<a href="https://www.udemy.com/dart-and-flutter-the-complete-developers-guide/learn/v4/overview">Flutter Tutorial in Udemy III</a><br>
 <li><b>Overview</b></li>
 </ol>
 </li>
