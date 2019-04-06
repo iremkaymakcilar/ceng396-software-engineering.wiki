@@ -39,5 +39,5 @@ This application will provide students to meet with other students that will hel
 <li>**Dynamic model**</li>
 <li>**User interface—navigational patand screen mock-ups**</li>
 </ol>
-<ol>**Glossary**</ol>
+<li>Glossary</li>
 </ol>
