@@ -10,19 +10,22 @@
 <li>Overview</li>
 </ol>
 </li>
-2. Current system
-3. Proposed system
-* Overview
-* Functional requirements
-* Non functional requirements
-Usability
-Reliability
-Performance
-Supportability
-Implementation
-Interface
-Packaging
-Legal
+<li>Current system</li>
+<ol>Proposed system
+<li>Overview</li>
+<li>Functional requirements</li>
+<li>Non functional requirements</li>
+<ol>
+<li>Usability</li>
+<li>Reliability</li>
+<li>Performance</li>
+<li>Supportability</li>
+<li>Implementation</li>
+<li>Interface</li>
+<li>Packaging</li>
+<li>Legal</li>
+</ol>
+</ol>
 System models
 Scenarios
 Use case model
