@@ -30,20 +30,20 @@ Authorization levels: These roles are divided into two The first role is seller 
 <li><b>Non functional requirements</b></li>
 <ol>
 <li><b>Usability</b></li>
-Our main aim is to offer smooth, understandable and fast application for users.This is why we use dart programming language.Flutter present to make smooth and fast app.
+Our main aim is to offer smooth, understandable and fast application for users. This is why we use Dart programming language. Flutter presents opportunities to make smooth and fast application.
 <li><b>Reliability</b></li>
 <li><b>Performance</b></li>
-
 <li><b>Supportability</b></li>
-Our program implemented by dart programming language.Dart programming language can be executable by using android phone and IOS phones.We dont need to change our code for different type of operating systems.
+Our program is implemented by Dart programming language. Dart programming language can be executable by using an Android
+and IOS phones. We dont need to change our code for different type of operating systems.
 <li><b>Implementation</b></li>
-In our project, we use android studio for the design. We're using dart programming language in flutter.
+In our project, we use Android Studio for the design, for back-end we use Dart and for front-end we use Flutter.
 <li><b>Interface</b></li>
-We use android studio defaults for designing the master page.
+We use Android Studio's default settings for designing the master page.
 <li><b>Packaging</b></li>
-The packages we use are in Android Studio .1.flutter for windows 1.2.1 version.
+The packages we use, are in Android Studio which is in version 3.3.2. Flutter for Windows 1.2.1 version.
 <li><b>Legal</b></li>
-We need to accept google developer distribution agreement and apple developer distribution agreement for uploading our app in these platforms.
+We need to accept Google Developer Distribution Agreement and Apple Developer Distribution Agreement for uploading our application in these platforms.
 </ol>
 <li><b>System models</b></li>
 <ol>
