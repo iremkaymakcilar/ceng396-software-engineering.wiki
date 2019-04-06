@@ -25,12 +25,12 @@ This application will provide students to meet with other students that will hel
 <li><b>Overview</b></li>
 We use Dart programming language with using Flutter in Android Studio.By using Dart programming language, We gain more options for 2D mobil applications, also dart programming language can work both in Android and IOS systems.
 <li><b>Functional requirements</b></li>
-Administrative Functions: Admin can manage all items which is uploaded by user in our application The administrator will be able to perform operations such deleting inapprotiate items which is reported by user,change items also send message to warn user about inappropriate behavior such as disturbing people by using chat etc.
-Authorization levels: These roles are divided into two The first role is seller , second role is a buyer. User can be both role. There will be different page for each role. User can decide own role and can use page whatever user want.
+Administrative Functions: Admin can manage all items which is uploaded by user in our application. The administrator will be able to perform operations such as deleting inappropriate items which is reported by user,change items also send message to warn user about inappropriate behavior such as disturbing people by using chat etc.
+Authorization levels: These roles are divided into two. The first role is seller, second role is the buyer. User can be both in roles. There will be different page for each role.
 <li><b>Non functional requirements</b></li>
 <ol>
 <li><b>Usability</b></li>
-Our main aim is to offer smooth, understandable and fast application for users. This is why we use Dart programming language. Flutter presents opportunities to make smooth and fast application.
+Our main aim is to offer smooth, understandable and fast application for users. This is why we use Dart programming language. Also Flutter presents opportunities to make smooth and fast application.
 <li><b>Reliability</b></li>
 <li><b>Performance</b></li>
 <li><b>Supportability</b></li>
