@@ -26,7 +26,6 @@
 <li>Packaging</li>
 <li>Legal</li>
 </ol>
-</ol>
 <li>System models</li>
 <ol>
 <li>Scenarios</li>
