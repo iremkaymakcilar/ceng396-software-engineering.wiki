@@ -1,6 +1,6 @@
 1. Introduction
-* Purpose of the system
-* Scope of the system
+ i. Purpose of the system
+ ii. Scope of the system
 * Objectives and success criteria of the project
 * Definitions, acronyms, and abbreviations
 * References
