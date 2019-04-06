@@ -27,11 +27,13 @@
 <li>Legal</li>
 </ol>
 </ol>
-System models
-Scenarios
-Use case model
-Object model
-Dynamic model
-User interface—navigational patand screen mock-ups
+<li>System models</li>
+<ol>
+<li>Scenarios</li>
+<li>Use case model</li>
+<li>Object model</li>
+<li>Dynamic model</li>
+<li>User interface—navigational patand screen mock-ups</li>
+</ol>
 4. Glossary
 </ol>
