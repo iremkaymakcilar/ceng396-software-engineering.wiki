@@ -11,7 +11,8 @@
 </ol>
 </li>
 <li>Current system</li>
-<ol><li>Proposed system</li>
+<li>Proposed system</li>
+<ol>
 <li>Overview</li>
 <li>Functional requirements</li>
 <li>Non functional requirements</li>
