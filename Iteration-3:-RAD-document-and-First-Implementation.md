@@ -11,11 +11,11 @@ This application will provide students to meet with other students that will hel
 <li><b>Definitions, acronyms, and abbreviations</b></li>
 
 <li><b>References</b></li>
-<a href="https://www.youtube.com/watch?v=5rtujDjt50I&list=PLlxmoA0rQ-LyHW9voBdNo4gEEIh0SjG-q">Dart Tutorial</a><br>
-<a href="https://flutter.dev/docs/development/ui/widgets">Flutters' Official Documentation</a><br>
-<a href="https://www.udemy.com/learn-flutter-dart-to-build-ios-android-apps/learn/v4/overview">Flutter Tutorial in Udemy I</a><br>
-<a href="https://www.udemy.com/flutter-dart-the-complete-flutter-app-development-course/learn/v4/overview">Flutter Tutorial in Udemy II</a><br>
-<a href="https://www.udemy.com/dart-and-flutter-the-complete-developers-guide/learn/v4/overview">Flutter Tutorial in Udemy III</a><br>
+<a href="https://www.youtube.com/watch?v=5rtujDjt50I&list=PLlxmoA0rQ-LyHW9voBdNo4gEEIh0SjG-q" target="_blank">Dart Tutorial</a><br>
+<a href="https://flutter.dev/docs/development/ui/widgets" target="_blank">Flutters' Official Documentation</a><br>
+<a href="https://www.udemy.com/learn-flutter-dart-to-build-ios-android-apps/" target="_blank">Flutter Tutorial in Udemy I</a><br>
+<a href="https://www.udemy.com/flutter-dart-the-complete-flutter-app-development-course/" target="_blank">Flutter Tutorial in Udemy II</a><br>
+<a href="https://www.udemy.com/dart-and-flutter-the-complete-developers-guide/" target="_blank">Flutter Tutorial in Udemy III</a><br>
 <li><b>Overview</b></li>
 </ol>
 </li>
