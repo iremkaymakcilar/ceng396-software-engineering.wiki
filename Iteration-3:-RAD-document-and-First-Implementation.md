@@ -37,21 +37,25 @@ Our main aim is to offer smooth, understandable and fast application for users. 
 Our program is implemented by Dart programming language. Dart programming language can be executable by using an Android
 and IOS phones. We dont need to change our code for different type of operating systems.
 <li><b>Implementation</b></li>
-In our project, we use Android Studio for the design, for back-end we use Dart and for front-end we use Flutter.
+In our project, we will use Android Studio for the design, for back-end ,Also we will use Dart and for front-end we'll use Flutter.
 <li><b>Interface</b></li>
-We use Android Studio's default settings for designing the master page.
+We will use Android Studios' default settings for designing the master page.
 <li><b>Packaging</b></li>
-The packages we use, are in Android Studio which is in version 3.3.2. Flutter for Windows 1.2.1 version.
+The packages that we will use, are in Android Studio which is in version 3.3.2. Flutter for Windows 1.2.1 version.
 <li><b>Legal</b></li>
-We need to accept Google Developer Distribution Agreement and Apple Developer Distribution Agreement for uploading our application in these platforms.
+Users need to accept Google Developer Distribution Agreement and Apple Developer Distribution Agreement for uploading our application in these platforms.
 </ol>
 <li><b>System models</b></li>
 <ol>
 <li><b>Scenarios</b></li>
 <li><b>Use case model</b></li>
+<a href="http://tinypic.com?ref=2nicobo" target="_blank"><img src="http://i66.tinypic.com/2nicobo.png" border="0" alt="Image and video hosting by TinyPic"></a>
 <li><b>Object model</b></li>
 <li><b>Dynamic model</b></li>
 <li><b>User interface—navigational patand screen mock-ups</b></li>
+
+[![MinWin](https://user-images.githubusercontent.com/48918029/55682824-19ac9d80-5941-11e9-8fed-455610ca1fc0.jpg)](https://www.youtube.com/watch?v=8jLmF1eIQo0)
+
 </ol>
 </ol>
 <li><b>Glossary</b></li>
