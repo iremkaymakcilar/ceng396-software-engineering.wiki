@@ -48,6 +48,13 @@ Users need to accept Google Developer Distribution Agreement and Apple Developer
 <li><b>System models</b></li>
 <ol>
 <li><b>Scenarios</b></li>
+<b>A. Name:</b> Give a short, descriptive name to the use case.
+<b>B. Actors:</b> List the actors who can perform this use case.
+<b>C. Goals:</b> Explain what the actor or actors are trying to achieve.
+<b>D. Preconditions:</b> State of the system before the use case.
+<b>E. Summary:</b> Give a short informal description.
+<b>F. State of the system in following completion
+
 <li><b>Use case model</b></li>
 <a href="http://tinypic.com?ref=2nicobo" target="_blank"><img src="http://i66.tinypic.com/2nicobo.png" border="0" alt="Image and video hosting by TinyPic"></a>
 <li><b>Object model</b></li>
