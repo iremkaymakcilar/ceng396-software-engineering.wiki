@@ -9,6 +9,15 @@ This system provides access to needed materials easier than before, since the sy
 <li><b>Objectives and success criteria of the project</b></li>
 This application will provide students to meet with other students that will help students to expand their networks. Another important criteria in this application is that the buyer can buy materials cheaper than it used to be, and the seller won't have to keep old materials, instead seler can earn money from it.
 <li><b>Definitions, acronyms, and abbreviations</b></li>
+* Sign Up: The user will be able to create a profile for selling or buying necessary products.
+
+* Log In: The user will be able to enter the application with an account which was created before.
+
+* Home Page: In the home page the user will be able to see recently added produtcs that are closer to user as in same university or same city.
+
+* Profile: The user will be able to create a profile or edit the profile that is already created.
+
+* Message: The users can communicate with each other about anything.
 
 <li><b>References</b></li>
 <a href="https://www.youtube.com/watch?v=5rtujDjt50I&list=PLlxmoA0rQ-LyHW9voBdNo4gEEIh0SjG-q" target="_blank">Dart Tutorial</a><br>
@@ -32,7 +41,7 @@ Authorization levels: These roles are divided into two. The first role is seller
 Our main aim is to offer smooth, understandable and fast application for users. This is why we use Dart programming language. Also Flutter presents opportunities to make smooth and fast application.
 <li><b>Reliability</b></li>
 <li><b>Performance</b></li>
-This application will 
+This application will be able to 
 <li><b>Supportability</b></li>
 Our program is implemented by Dart programming language. Dart programming language can be executable by using an Android
 and IOS phones. We dont need to change our code for different type of operating systems.
@@ -41,15 +50,15 @@ In our project, we will use Android Studio for the design, for back-end ,Also we
 <li><b>Interface</b></li>
 We will use Android Studios' default settings for designing the master page.
 <li><b>Packaging</b></li>
-The packages that we will use, are in Android Studio which is in version 3.3.2. Flutter for Windows 1.2.1 version.
+The packages that we will be used, are in Android Studio which is in version 3.3.2. Flutter for Windows 1.2.1 version.
 <li><b>Legal</b></li>
 Users need to accept Google Developer Distribution Agreement and Apple Developer Distribution Agreement for uploading our application in these platforms.
 </ol>
 <li><b>System models</b></li>
 <ol>
 <li><b>Scenarios</b></li>
-<b>A. Name:</b> Give a short, descriptive name to the use case.
-<b>B. Actors:</b> List the actors who can perform this use case.
+<b>A. Name:</b> Student.
+<b>B. Actors:</b> Students.
 <b>C. Goals:</b> Explain what the actor or actors are trying to achieve.
 <b>D. Preconditions:</b> State of the system before the use case.
 <b>E. Summary:</b> Give a short informal description.
@@ -59,8 +68,8 @@ Users need to accept Google Developer Distribution Agreement and Apple Developer
 <a href="http://tinypic.com?ref=2nicobo" target="_blank"><img src="http://i66.tinypic.com/2nicobo.png" border="0" alt="Image and video hosting by TinyPic"></a>
 <li><b>Object model</b></li>
 <li><b>Dynamic model</b></li>
-<li><b>User interface—navigational patand screen mock-ups</b></li>
-This section contains the video of our application.
+<li><b>User interface—navigational patand screen mock-ups</b></li><br>
+This section contains the video of our application.<br>
 
 [![MinWin](https://user-images.githubusercontent.com/48918029/55682824-19ac9d80-5941-11e9-8fed-455610ca1fc0.jpg)](https://www.youtube.com/watch?v=8jLmF1eIQo0)
 
