@@ -35,8 +35,9 @@ Authorization levels: These roles are divided into two. The first role is seller
 <li><b>Usability</b></li>
 Our main aim is to offer smooth, understandable and fast application for users. This is why we use Dart programming language. Also Flutter presents opportunities to make smooth and fast application.
 <li><b>Reliability</b></li>
+When this application done, the app will be tested if there is any dysfunctionality. After the tests, the application will be upload into Google Play Store and App Store.
 <li><b>Performance</b></li>
-This application will be able to 
+The application should be fast enough to satisfy the user.
 <li><b>Supportability</b></li>
 Our program is implemented by Dart programming language. Dart programming language can be executable by using an Android
 and IOS phones. We dont need to change our code for different type of operating systems.
