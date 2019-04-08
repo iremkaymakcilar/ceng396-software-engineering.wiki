@@ -53,13 +53,21 @@ Users need to accept Google Developer Distribution Agreement and Apple Developer
 <li><b>System models</b></li>
 <ol>
 <li><b>Scenarios</b></li>
-<b>A. Name:</b> Student.
-<b>B. Actors:</b> Students.
-<b>C. Goals:</b> Explain what the actor or actors are trying to achieve.
-<b>D. Preconditions:</b> State of the system before the use case.
-<b>E. Summary:</b> Give a short informal description.
-<b>F. State of the system in following completion
-
+A. Name: Adding item.
+B. Actors: User
+C. Goals: The goal is to add an item.
+D. Preconditions: To be able to add an item, the user should be sign up and log in to the system. After these steps the user should press the "Camera" icon at the middle.
+E. Summary: The user can add  new item to the system to sell it. The properties of the product must be entered to given spaces.
+F. Related use case: Manage Item
+G. Steps: 
+User signs up.
+User logs in.
+User presses "Camera" icon.
+User takes photos of the product.
+User inputs asked data to necessary fields.
+User presses the button which sends the product to Admin before it is published.
+Admin decides whether the product is appropriate for this applicaton or not.
+According to the result the product will published.
 <li><b>Use case model</b></li>
 <a href="http://tinypic.com?ref=2nicobo" target="_blank"><img src="http://i66.tinypic.com/2nicobo.png" border="0" alt="Image and video hosting by TinyPic"></a>
 <li><b>Object model</b></li>
