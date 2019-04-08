@@ -19,7 +19,6 @@ This application will provide students to meet with other students that will hel
 * Profile: The user will be able to create a profile or edit the profile that is already created.
 
 * Message: The users can communicate with each other about anything.
-
 <li><b>References</b></li>
 <a href="https://www.youtube.com/watch?v=5rtujDjt50I&list=PLlxmoA0rQ-LyHW9voBdNo4gEEIh0SjG-q" target="_blank">Dart Tutorial</a><br>
 <a href="https://flutter.dev/docs/development/ui/widgets" target="_blank">Flutters' Official Documentation</a><br>
