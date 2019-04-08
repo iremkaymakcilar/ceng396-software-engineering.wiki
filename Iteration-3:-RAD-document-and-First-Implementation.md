@@ -53,6 +53,7 @@ Users need to accept Google Developer Distribution Agreement and Apple Developer
 <li><b>Object model</b></li>
 <li><b>Dynamic model</b></li>
 <li><b>User interface—navigational patand screen mock-ups</b></li>
+This section contains the video of our application.
 
 [![MinWin](https://user-images.githubusercontent.com/48918029/55682824-19ac9d80-5941-11e9-8fed-455610ca1fc0.jpg)](https://www.youtube.com/watch?v=8jLmF1eIQo0)
 
