@@ -9,10 +9,15 @@ This system provides access to needed materials easier than before, since the sy
 <li><b>Objectives and success criteria of the project</b></li>
 This application will provide students to meet with other students that will help students to expand their networks. Another important criteria in this application is that the buyer can buy materials cheaper than it used to be, and the seller won't have to keep old materials, instead seler can earn money from it.
 <li><b>Definitions, acronyms, and abbreviations</b></li>
+
 * Sign Up: The user will be able to create a profile for selling or buying necessary products.
+
 * Log In: The user will be able to enter the application with an account which was created before.
+
 * Home Page: In the home page the user will be able to see recently added produtcs that are closer to user as in same university or same city.
+
 * Profile: The user will be able to create a profile or edit the profile that is already created.
+
 * Message: The users can communicate with each other about anything.
 
 <li><b>References</b></li>
