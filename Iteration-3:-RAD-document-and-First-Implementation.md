@@ -10,7 +10,7 @@ This system provides access to needed materials easier than before, since the sy
 This application will provide students to meet with other students that will help students to expand their networks. Another important criteria in this application is that the buyer can buy materials cheaper than it used to be, and the seller won't have to keep old materials, instead seler can earn money from it.
 <li><b>Definitions, acronyms, and abbreviations</b></li>
 <li>
-Sign Up: The user will be able to create a profile for selling or buying necessary products.
+* Sign Up: The user will be able to create a profile for selling or buying necessary products.
 
 Log In: The user will be able to enter the application with an account which was created before.
 
