@@ -16,7 +16,6 @@ This application will provide students to meet with other students that will hel
 <a href="https://www.udemy.com/learn-flutter-dart-to-build-ios-android-apps/" target="_blank">Flutter Tutorial in Udemy I</a><br>
 <a href="https://www.udemy.com/flutter-dart-the-complete-flutter-app-development-course/" target="_blank">Flutter Tutorial in Udemy II</a><br>
 <a href="https://www.udemy.com/dart-and-flutter-the-complete-developers-guide/" target="_blank">Flutter Tutorial in Udemy III</a><br>
-<li><b>Overview</b></li>
 </ol>
 </li>
 <li><b>Current system</b></li>
@@ -26,13 +25,14 @@ This application will provide students to meet with other students that will hel
 We use Dart programming language with using Flutter in Android Studio. By using Dart programming language, we gain more options for 2D mobil applications. Also Dart programming language can work both in Android and IOS systems.
 <li><b>Functional requirements</b></li>
 Administrative Functions: Admin can manage all items which is uploaded by user in our application. The administrator will be able to perform operations such as deleting inappropriate items which is reported by user,change items also send message to warn user about inappropriate behavior such as disturbing people by using chat etc.
-Authorization levels: These roles are divided into two. The first role is seller, second role is the buyer. User can be both in roles. There will be different page for each role.
+Authorization levels: These roles are divided into two. The first role is seller, second role is the buyer. User can be in both roles. There will be different page for each role.
 <li><b>Non functional requirements</b></li>
 <ol>
 <li><b>Usability</b></li>
 Our main aim is to offer smooth, understandable and fast application for users. This is why we use Dart programming language. Also Flutter presents opportunities to make smooth and fast application.
 <li><b>Reliability</b></li>
 <li><b>Performance</b></li>
+This application will 
 <li><b>Supportability</b></li>
 Our program is implemented by Dart programming language. Dart programming language can be executable by using an Android
 and IOS phones. We dont need to change our code for different type of operating systems.
