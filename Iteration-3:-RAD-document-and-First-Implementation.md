@@ -11,9 +11,13 @@ This application will provide students to meet with other students that will hel
 <li><b>Definitions, acronyms, and abbreviations</b></li>
 <li>
 Sign Up: The user will be able to create a profile for selling or buying necessary products.
+
 Log In: The user will be able to enter the application with an account which was created before.
+
 Home Page: In the home page the user will be able to see recently added produtcs that are closer to user as in same university or same city.
+
 Profile: The user will be able to create a profile or edit the profile that is already created.
+
 Message: The users can communicate with each other about anything.
 </li>
 <li><b>References</b></li>
