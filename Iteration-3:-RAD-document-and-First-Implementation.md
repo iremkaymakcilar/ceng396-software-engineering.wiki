@@ -38,15 +38,15 @@ Authorization levels: These roles are divided into two. The first role is seller
 <li><b>Reliability</b></li>
 * We progressively test the MinWin codes during the development of the application. 
 * After the MinWin application is completed, the users can test our application and they will be able to give us feedbacks.
-<li><b>Performance</b></li>
+<li><b>Performance</b>
 * The users can easily add new products, delete and edit their existing products.
-* The users will be able to add new informations to their profile, or remove any information that they want. 
+* The users will be able to add new informations to their profile, or remove any information that they want. </li>
 <li><b>Supportability</b></li>
 * MinWin can run both in Android and IOS.
 * Any error detected by the user can be reported to developers using the report system.
 and IOS phones.
 <li><b>Implementation</b></li>
-<li>MinWin application is implemented by Dart programming language. </li>
+* MinWin application is implemented by Dart programming language.
 * Dart programming language can be executable by using an Android.
 <li><b>Interface</b></li>
 * We will use Android Studios' default settings for designing the master page.
