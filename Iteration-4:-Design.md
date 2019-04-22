@@ -57,6 +57,7 @@ The goal of our application is to help users to sell or buy materials they neede
 ● The application will be designed for both Android and IOS platforms. We will use Dart programming language for backend, Flutter  framework for frontend.
 <li><b>Persistent data management</b></li>
 <li><b>Access control and security</b></li>
+● There are no security issues in this application. We are keeping personal informations of users private.
 <li><b>Global software control</b></li>
 <li><b>Boundary conditions</b></li>
 </ol>
