@@ -42,8 +42,8 @@ The purpose of this system is to create a mobile application for all university 
 <a href="https://www.udemy.com/flutter-dart-the-complete-flutter-app-development-course/" target="_blank">Flutter Tutorial in Udemy II</a><br>
 <a href="https://www.udemy.com/dart-and-flutter-the-complete-developers-guide/" target="_blank">Flutter Tutorial in Udemy III</a><br>
 <li><b>Overview</b></li>
-MinWin is an application for students to use.<br>
-Main goal of the application is to help students to sell or buy materials they needed.
+●MinWin is an application for students to use.<br>
+●Main goal of the application is to help students to sell or buy materials they needed.
 </ol>
 </li>
 <li><b>Current software architecture</b></li>
