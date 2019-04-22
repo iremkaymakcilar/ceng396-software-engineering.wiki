@@ -1,10 +1,10 @@
 <h2>System Design Document (SDD)</h2>
 <ol>
-<li>Introduction
+<li><b>Introduction</b>
 <ol>
-<li>Purpose of the system</li>
+<li><b>Purpose of the system</b></li>
 The purpose of this system is to create a mobile application for all university students to be able to buy or sell necessary equipments, notes, books etc. The purchaser will be able to buy needed materials for a reasonable price or exchange goods with each other.
-<li>Design goals</li>
+<li><b>Design goals</b></li>
 <ol>
 <li>Usability</li>
 MinWin can be used in both mobile platforms (Android and IOS).<br>
@@ -28,38 +28,38 @@ The packages that we will using, are in Android Studio which is in version 3.3.2
 <li>Legal</li>
 Users need to accept Google Developer Distribution Agreement and Apple Developer Distribution Agreement for uploading our application in these platforms.
 </ol>
-<li>Definitions, acronyms, and abbreviations</li>
+<li><b>Definitions, acronyms, and abbreviations</b></li>
 <b>Sign Up:</b> The user will be able to create a profile for selling or buying necessary products.<br>
 <b>Log In:</b> The user will be able to enter the application with an account which was created before.<br>
 <b>Home Page:</b> In the home page the user will be able to see recently added produtcs that are closer to user as in same university or same city.<br>
 <b>Profile:</b> The user will be able to create a profile or edit the profile that is already created.<br>
 <b>Message:</b> The users can communicate with each other about anything.<br>
-<li>References</li>
+<li><b>References</b></li>
 <a href="https://www.youtube.com/watch?v=5rtujDjt50I&list=PLlxmoA0rQ-LyHW9voBdNo4gEEIh0SjG-q" target="_blank">Dart Tutorial</a><br>
 <a href="https://flutter.dev/docs/development/ui/widgets" target="_blank">Flutters' Official Documentation</a><br>
 <a href="https://www.udemy.com/learn-flutter-dart-to-build-ios-android-apps/" target="_blank">Flutter Tutorial in Udemy I</a><br>
 <a href="https://www.udemy.com/flutter-dart-the-complete-flutter-app-development-course/" target="_blank">Flutter Tutorial in Udemy II</a><br>
 <a href="https://www.udemy.com/dart-and-flutter-the-complete-developers-guide/" target="_blank">Flutter Tutorial in Udemy III</a><br>
-<li>Overview</li>
+<li><b>Overview</b></li>
 MinWin is an application for students to use.<br>
 Main goal of the application is to help students to sell or buy materials they needed.
 </ol>
 </li>
-<li>Current software architecture</li>
+<li><b>Current software architecture</b></li>
 The goal of our application is to help users to sell or buy materials they needed. There are several platforms such as adding product, editting product, creating profile, editing profile, searching product etc. Also in the home page the registered users can see recommended products that was added by another user, which is near to their schools. 
 <li>Proposed software architecture</li>
 <ol>
-<li>Overview</li>
-<li>Subsystem decomposition</li>
-<li>Hardware/software mapping</li>
-<li>Persistent data management</li>
-<li>Access control and security</li>
-<li>Global software control</li>
-<li>Boundary conditions</li>
+<li><b>Overview</b></li>
+<li><b>Subsystem decomposition</b></li>
+<li><b>Hardware/software mapping</b></li>
+<li><b>Persistent data management</b></li>
+<li><b>Access control and security</b></li>
+<li><b>Global software control</b></li>
+<li><b>Boundary conditions</b></li>
 </ol>
 </li>
-<li>Subsystem services</li>
+<li><b>Subsystem services</b></li>
 </ol>
 <ul>
-<li>Glossary</li>
+<li><b>Glossary</b></li>
 </ul>
