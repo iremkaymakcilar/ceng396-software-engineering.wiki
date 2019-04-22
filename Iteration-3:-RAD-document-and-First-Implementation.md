@@ -33,20 +33,25 @@ Authorization levels: These roles are divided into two. The first role is seller
 <li><b>Non functional requirements</b></li>
 <ol>
 <li><b>Usability</b></li>
-Our main aim is to offer smooth, understandable and fast application for users. This is why we use Dart programming language. Also Flutter presents opportunities to make smooth and fast application.
+* MinWin can be used in both mobile platforms (Android and IOS).
+* MinWin will be an understandable, fast and smooth application.
 <li><b>Reliability</b></li>
-When this application done, the app will be tested if there is any dysfunctionality. After the tests, the application will be upload into Google Play Store and App Store.
+* We progressively test the MinWin codes during the development of the application. 
+* After the MinWin application is completed, the users can test our application and they will be able to give us feedbacks.
 <li><b>Performance</b></li>
-The application should be fast enough to satisfy the user.
+* The users can easily add new products, delete and edit their existing products.
+* The users will be able to add new informations to their profile, or remove any information that they want. 
 <li><b>Supportability</b></li>
-Our program is implemented by Dart programming language. Dart programming language can be executable by using an Android
-and IOS phones. We dont need to change our code for different type of operating systems.
+* MinWin can run both in Android and IOS.
+* Any error detected by the user can be reported to developers using the report system.
+and IOS phones.
 <li><b>Implementation</b></li>
-In our project, we will use Android Studio for the design, for back-end ,Also we will use Dart and for front-end we'll use Flutter.
+* MinWin application is implemented by Dart programming language. 
+* Dart programming language can be executable by using an Android.
 <li><b>Interface</b></li>
-We will use Android Studios' default settings for designing the master page.
+* We will use Android Studios' default settings for designing the master page.
 <li><b>Packaging</b></li>
-The packages that we will be used, are in Android Studio which is in version 3.3.2. Flutter for Windows 1.2.1 version.
+* The packages that we will using, are in Android Studio which is in version 3.3.2. Flutter for Windows 1.2.1 version.
 <li><b>Legal</b></li>
 Users need to accept Google Developer Distribution Agreement and Apple Developer Distribution Agreement for uploading our application in these platforms.
 </ol>
