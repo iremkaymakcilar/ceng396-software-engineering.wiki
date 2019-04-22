@@ -1,6 +1,8 @@
 <h2>System Design Document (SDD)</h2>
 <ol>
 <li><b>Introduction</b>
+
+***
 <ol>
 <li><b>Purpose of the system</b></li>
 The purpose of this system is to create a mobile application for all university students to be able to buy or sell necessary equipments, notes, books etc. The purchaser will be able to buy needed materials for a reasonable price or exchange goods with each other.
@@ -9,6 +11,7 @@ The purpose of this system is to create a mobile application for all university 
 <li><b>Usability</b></li>
 MinWin can be used in both mobile platforms (Android and IOS).<br>
 MinWin will be an understandable, fast and smooth application. <br>
+
 <li><b>Reliability</b></li>
 We progressively test the MinWin codes during the development of the application. <br>
 After the MinWin application is completed, the users can test our application and they will be able to give us feedbacks.<br>
