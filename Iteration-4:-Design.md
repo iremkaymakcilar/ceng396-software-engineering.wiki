@@ -5,6 +5,7 @@
 <li><b>Purpose of the system</b></li>
 The purpose of this system is to create a mobile application for all university students to be able to buy or sell necessary equipments, notes, books etc. The purchaser will be able to buy needed materials for a reasonable price or exchange goods with each other.
 <li><b>Design goals</b></li>
+<ol>
 <li><b>Usability</b></li>
 MinWin can be used in both mobile platforms (Android and IOS).<br>
 MinWin will be an understandable, fast and smooth application. <br>
@@ -26,6 +27,7 @@ We will use Android Studios' default settings for designing the master page.
 The packages that we will using, are in Android Studio which is in version 3.3.2. Flutter for Windows 1.2.1 version.
 <li><b>Legal</b></li>
 Users need to accept Google Developer Distribution Agreement and Apple Developer Distribution Agreement for uploading our application in these platforms.
+</ol>
 <li><b>Definitions, acronyms, and abbreviations</b></li>
 <b>Sign Up:</b> The user will be able to create a profile for selling or buying necessary products.<br>
 <b>Log In:</b> The user will be able to enter the application with an account which was created before.<br>
