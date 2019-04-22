@@ -60,6 +60,6 @@ The goal of our application is to help users to sell or buy materials they neede
 </li>
 <ol>
 <li><b>Subsystem services</b></li>
-<b>Glossary</b>
 </ol>
+<b>Glossary</b>
 </ol>
