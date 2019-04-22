@@ -46,7 +46,7 @@ Authorization levels: These roles are divided into two. The first role is seller
 * Any error detected by the user can be reported to developers using the report system.
 and IOS phones.
 <li><b>Implementation</b></li>
-<ol>MinWin application is implemented by Dart programming language. </ol>
+<li>MinWin application is implemented by Dart programming language. </li>
 * Dart programming language can be executable by using an Android.
 <li><b>Interface</b></li>
 * We will use Android Studios' default settings for designing the master page.
