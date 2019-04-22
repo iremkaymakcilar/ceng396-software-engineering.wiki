@@ -25,16 +25,16 @@ Dart programming language can be executable by using an Android.<br>
 <li><b>Interface</b></li>
 We will use Android Studios' default settings for designing the master page.
 <li><b>Packaging</b></li>
-The packages that we will using, are in Android Studio which is in version 3.3.2. Flutter for Windows 1.2.1 version.
+●The packages that we will using, are in Android Studio which is in version 3.3.2. Flutter for Windows 1.2.1 version.
 <li><b>Legal</b></li>
-Users need to accept Google Developer Distribution Agreement and Apple Developer Distribution Agreement for uploading our application in these platforms.
+●Users need to accept Google Developer Distribution Agreement and Apple Developer Distribution Agreement for uploading our application in these platforms.
 </ol>
 <li><b>Definitions, acronyms, and abbreviations</b></li>
-<b>Sign Up:</b> The user will be able to create a profile for selling or buying necessary products.<br>
-<b>Log In:</b> The user will be able to enter the application with an account which was created before.<br>
-<b>Home Page:</b> In the home page the user will be able to see recently added produtcs that are closer to user as in same university or same city.<br>
-<b>Profile:</b> The user will be able to create a profile or edit the profile that is already created.<br>
-<b>Message:</b> The users can communicate with each other about anything.<br>
+<b>●Sign Up:</b> The user will be able to create a profile for selling or buying necessary products.<br>
+<b>●Log In:</b> The user will be able to enter the application with an account which was created before.<br>
+<b>●Home Page:</b> In the home page the user will be able to see recently added produtcs that are closer to user as in same university or same city.<br>
+<b>●Profile:</b> The user will be able to create a profile or edit the profile that is already created.<br>
+<b>●Message:</b> The users can communicate with each other about anything.<br>
 <li><b>References</b></li>
 <a href="https://www.youtube.com/watch?v=5rtujDjt50I&list=PLlxmoA0rQ-LyHW9voBdNo4gEEIh0SjG-q" target="_blank">Dart Tutorial</a><br>
 <a href="https://flutter.dev/docs/development/ui/widgets" target="_blank">Flutters' Official Documentation</a><br>
