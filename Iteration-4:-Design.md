@@ -47,7 +47,7 @@ Main goal of the application is to help students to sell or buy materials they n
 </ol>
 </li>
 <li><b>Current software architecture</b></li>
-The goal of our application is to help users to sell or buy materials they needed. There are several platforms such as adding product, editting product, creating profile, editing profile, searching product etc. Also in the home page the registered users can see recommended products that was added by another user, which is near to their schools. 
+The goal of our application is to help users to sell or buy materials they needed. There are several platforms such as adding product, editting product, creating profile, editing profile, searching product etc. Also in the home page the registered users can see recommended products that was added by other users that are near to the searching user. 
 <li><b>Proposed software architecture</b></li>
 <ol>
 <li><b>Overview</b></li>
