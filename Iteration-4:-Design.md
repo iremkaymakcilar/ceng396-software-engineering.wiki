@@ -52,6 +52,7 @@ The goal of our application is to help users to sell or buy materials they neede
 <ol>
 <li><b>Overview</b></li>
 <li><b>Subsystem decomposition</b></li>
+<a href="http://tinypic.com?ref=6qwnle" target="_blank"><img src="http://i66.tinypic.com/6qwnle.png" border="0" alt="Image and video hosting by TinyPic"></a>
 <li><b>Hardware/software mapping</b></li>
 <li><b>Persistent data management</b></li>
 <li><b>Access control and security</b></li>
