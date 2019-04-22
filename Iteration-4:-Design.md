@@ -6,26 +6,26 @@
 The purpose of this system is to create a mobile application for all university students to be able to buy or sell necessary equipments, notes, books etc. The purchaser will be able to buy needed materials for a reasonable price or exchange goods with each other.
 <li><b>Design goals</b></li>
 <ol>
-<li>Usability</li>
+<li><b>Usability</b></li>
 MinWin can be used in both mobile platforms (Android and IOS).<br>
 MinWin will be an understandable, fast and smooth application. <br>
-<li>Reliability</li>
+<li><b>Reliability</b></li>
 We progressively test the MinWin codes during the development of the application. <br>
 After the MinWin application is completed, the users can test our application and they will be able to give us feedbacks.<br>
-<li>Performance</li>
+<li><b>Performance</b></li>
 The users can easily add new products, delete and edit their existing products. <br>
 The users will be able to add new informations to their profile, or remove any information that they want.<br> 
-<li>Supportability</li>
+<li><b>Supportability</b></li>
 MinWin can run both in Android and IOS.<br>
 Any error detected by the user can be reported to developers using the report system.<br>
-<li>Implementation</li>
+<li><b>Implementation</b></li>
 MinWin application is implemented by Dart programming language.<br>
 Dart programming language can be executable by using an Android.<br>
-<li>Interface</li>
+<li><b>Interface</b></li>
 We will use Android Studios' default settings for designing the master page.
-<li>Packaging</li>
+<li><b>Packaging</b></li>
 The packages that we will using, are in Android Studio which is in version 3.3.2. Flutter for Windows 1.2.1 version.
-<li>Legal</li>
+<li><b>Legal</b></li>
 Users need to accept Google Developer Distribution Agreement and Apple Developer Distribution Agreement for uploading our application in these platforms.
 </ol>
 <li><b>Definitions, acronyms, and abbreviations</b></li>
@@ -47,7 +47,7 @@ Main goal of the application is to help students to sell or buy materials they n
 </li>
 <li><b>Current software architecture</b></li>
 The goal of our application is to help users to sell or buy materials they needed. There are several platforms such as adding product, editting product, creating profile, editing profile, searching product etc. Also in the home page the registered users can see recommended products that was added by another user, which is near to their schools. 
-<li>Proposed software architecture</li>
+<li><b>Proposed software architecture</b></li>
 <ol>
 <li><b>Overview</b></li>
 <li><b>Subsystem decomposition</b></li>
