@@ -58,5 +58,6 @@ The goal of our application is to help users to sell or buy materials they neede
 <li><b>Boundary conditions</b></li>
 </ol>
 </li>
+<li><b>Subsystem services</b></li>
 <li><b>Glossary</b></li>
 </ol>
