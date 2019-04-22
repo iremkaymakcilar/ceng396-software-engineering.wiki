@@ -41,9 +41,12 @@ Users need to accept Google Developer Distribution Agreement and Apple Developer
 <a href="https://www.udemy.com/flutter-dart-the-complete-flutter-app-development-course/" target="_blank">Flutter Tutorial in Udemy II</a><br>
 <a href="https://www.udemy.com/dart-and-flutter-the-complete-developers-guide/" target="_blank">Flutter Tutorial in Udemy III</a><br>
 <li><b>Overview</b></li>
+MinWin is an application for students to use.<br>
+Main goal of the application is to help students to sell or buy materials they needed.
 </ol>
 </li>
 <li><b>Current software architecture</b></li>
+The goal of our application is to help users to sell or buy materials they needed. There are several platforms such as adding product, editting product, creating profile, editing profile, searching product etc. Also in the home page the registered users can see recommended products that was added by another user, which is near to their schools. 
 <li><b>Proposed software architecture</b></li>
 <ol>
 <li><b>Overview</b></li>
