@@ -98,13 +98,13 @@ To store these data sets we decided to use a database system. Using database all
 ● There are no security issues in this application. We are keeping personal informations of users private.
 <img src="https://user-images.githubusercontent.com/38735984/56577440-b32bae80-65d3-11e9-940b-8967881973af.png">
 <li><b>Global software control</b></li>
-●
+● The following section will describe the software control implementation. Control flow is not distributed within Minwin sytem. This means that there is one control. Control Serves request input like  create account wait for it, resume control when it arrives to server after be approved the (cloud)server create a place for new user.This request have to pass some gate to be an approved request. Gate means some obstacle which we include the server system such as at least one email could be in the sytem for one user. Other user cannot use same email for create account.
 <li><b>Boundary conditions</b></li>
 ●
 </ol>
 </li>
 <li><b>Subsystem services</b></li>
-The following section will describe the software control implementation. Control flow is not distributed within Minwin sytem. This means that there is one control. Control Serves request input like  create account wait for it, resume control when it arrives to server after be approved the (cloud)server create a place for new user.This request have to pass some gate to be an approved request. Gate means some obstacle which we include the server system such as at least one email could be in the sytem for one user. Other user cannot use same email for create account.
+
 </ol>
 <ul>
 <li><b>Glossary</b></li>
