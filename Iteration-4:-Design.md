@@ -105,7 +105,8 @@ Firstly,the server  should run. If a users register to  the application, the pro
 </ol>
 </li>
 <li><b>Subsystem services</b></li>
-●Services of Mobile Application:The main purpose of mobile application is thar provide basic function like creating new user , management services etc.
+●<b>Services of Mobile Application:</b>
+The main purpose of mobile application is thar provide basic function like creating new user , management services etc.
 </ol>
 <ul>
 <li><b>Glossary</b></li>
