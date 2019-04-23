@@ -87,6 +87,13 @@ The goal of our application is to help users to sell or buy materials they neede
 <li><b>Hardware/software mapping</b></li>
 ● The application will be designed for both Android and IOS platforms. We will use Dart programming language for backend, Flutter  framework for frontend.
 <li><b>Persistent data management</b></li>
+MinWin stores three type of objects.<br>
+●First of all the users information that includes private and public information 
+which is the information that the user enters into the system at first.Other than the user only admin can see these.This
+data set is needs to be well defined it can be changed later on but frequent changes should be avoided and managed by USERMANAGEMENT.<br>
+●Secondly all the items' information that are created later on by the users when adding new item to the system this set is managed by ITEMMANAGEMENT.<br>
+●Lastly chat history that are created while chatting between the users and stored during it which is managed by CHATHISTORYMANAGEMENT.<br>
+To store these data sets we choosed to use a database system.Using database allows us to perform complex queries on data sets and provide more flexibility.Admin will be able to handle data storage problems.<br>
 <li><b>Access control and security</b></li>
 ● There are no security issues in this application. We are keeping personal informations of users private.
 <img src="https://user-images.githubusercontent.com/38735984/56577440-b32bae80-65d3-11e9-940b-8967881973af.png">
