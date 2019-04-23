@@ -82,6 +82,7 @@ The goal of our application is to help users to sell or buy materials they neede
 <li><b>Persistent data management</b></li>
 <li><b>Access control and security</b></li>
 ● There are no security issues in this application. We are keeping personal informations of users private.
+<img src="https://user-images.githubusercontent.com/38735984/56577440-b32bae80-65d3-11e9-940b-8967881973af.png">
 <li><b>Global software control</b></li>
 <li><b>Boundary conditions</b></li>
 </ol>
