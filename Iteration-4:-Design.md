@@ -50,7 +50,7 @@ The goal of our application is to help users to sell or buy materials they neede
 <li><b>Proposed software architecture</b></li>
 <ol>
 <li><b>Overview</b></li>
-  In this section we describe the requirements of the distinct proposed software architecture such as subsystem decomposition, persistent data management, global software control, access control and security for user etc. also we mention about basics of the program.
+  In this section we describe the requirements of the distinct proposed software architecture such as subsystem decomposition, persistent data management, global software control, access control and security for user etc. also we mentioned about basics of the program.
 <li><b>Subsystem decomposition</b></li>
 <img src="http://i66.tinypic.com/6qwnle.png" border="0" alt="Image and video hosting by TinyPic">
 <ol>
