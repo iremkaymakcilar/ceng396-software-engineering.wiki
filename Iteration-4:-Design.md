@@ -109,6 +109,9 @@ Firstly,the server  should run. If a users register to  the application, the pro
 The main purpose of mobile application is thar provide basic function like creating new user , management services etc.<br>
 ●<b>Services of Network:</b> 
 The purpose of newtwork is that provides creating platform for subsytems to communicate each other. We need that communication for users can reach or manage their data
+<br>
+●<b>Services of User Interface and Data Storage:</b> 
+The purpose of the user interface and data storage is that provides getting contact with the user by displaying information which is provided by other subsystems and by procesing user information which is input the system by user and altering data if necessary. Users can manage display the data in application .Data storage purpose is store all information which belongs to user an systems.
 </ol>
 <ul>
 <li><b>Glossary</b></li>
