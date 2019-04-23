@@ -51,30 +51,37 @@ The goal of our application is to help users to sell or buy materials they neede
 <ol>
 <li><b>Overview</b></li>
 <li><b>Subsystem decomposition</b></li>
+<img src="http://i66.tinypic.com/6qwnle.png" border="0" alt="Image and video hosting by TinyPic">
 <ol>
 <li>
-<img src="http://i66.tinypic.com/6qwnle.png" border="0" alt="Image and video hosting by TinyPic">
 
-* INTERFACE:
+
+ INTERFACE:
 	Interface for the application differs for user types.For the common users, they will be able to register to system
-	login to the system, view items as well as add new items, view notifications and messages.For the admin, he/she will 
-	* MinWinUSER
-	* MinWinADMIN
+	login to the system, view items as well as add new items, view notifications and messages.For the admin, he/she will see the reports regarding to new additions to the system, and will be able to do everything that users can.  
+ 
+*  MinWinUSER
+*  MinWinADMIN
 
-	see the reports regarding to new additions to the system, and will be able to do everything that users can.  
-* APPLICATION:
+	
+</li>
+<li>
+ APPLICATION:
 	Application Server contains the main application logic and handles all application operations between users and database.
-	* Admin Management:Manages admin information
-	* User Management:Manages user information.
-	* Item Management:For adding, removing and viewing items
-	* Chat Management:To send and receive messages
-	* Notifications
 
-* STORAGE:
+*  Admin Management:Manages admin information
+*  User Management:Manages user information.
+*  Item Management:For adding, removing and viewing items
+*  Chat Management:To send and receive messages
+*  Notifications
+</li>
+<li>
+ STORAGE:
 	It stores all necessary data such as users' information, chats' history, added items informations.
-	* UserStorage
-	* ItemStorage
-	* ChatHistoryStorage
+
+*  UserStorage
+*  ItemStorage
+*  ChatHistoryStorage
 </li>
 </ol>
 <li><b>Hardware/software mapping</b></li>
