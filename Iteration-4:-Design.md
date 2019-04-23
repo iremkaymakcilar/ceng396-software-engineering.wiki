@@ -8,8 +8,7 @@ The purpose of this system is to create a mobile application for all university 
 <ol>
 <li><b>Usability</b></li>
 ●MinWin can be used in both mobile platforms (Android and IOS).<br>
-●MinWin will be an understandable, fast and smooth application. <br>
-
+●MinWin will be an understandable, fast and smooth application.<br>
 <li><b>Reliability</b></li>
 ●We progressively test the MinWin codes during the development of the application. <br>
 ●After the MinWin application is completed, the users can test our application and they will be able to give us feedbacks.<br>
