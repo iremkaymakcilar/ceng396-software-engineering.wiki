@@ -52,8 +52,8 @@ The goal of our application is to help users to sell or buy materials they neede
 <li><b>Overview</b></li>
 <li><b>Subsystem decomposition</b></li>
 <ol>
-<li>
-<a href="http://tinypic.com?ref=6qwnle" target="_blank"><img src="http://i66.tinypic.com/6qwnle.png" border="0" alt="Image and video hosting by TinyPic"></a>
+
+<img src="http://i66.tinypic.com/6qwnle.png" border="0" alt="Image and video hosting by TinyPic">
 
 * INTERFACE:
 	Interface for the application differs for user types.For the common users, they will be able to register to system
