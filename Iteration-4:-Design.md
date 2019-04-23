@@ -100,7 +100,8 @@ To store these data sets we decided to use a database system. Using database all
 <li><b>Global software control</b></li>
 ● The following section will describe the software control implementation. Control flow is not distributed within Minwin sytem. This means that there is one control. Control Serves request input like  create account wait for it, resume control when it arrives to server after be approved the (cloud)server create a place for new user.This request have to pass some gate to be an approved request. Gate means some obstacle which we include the server system such as at least one email could be in the sytem for one user. Other user cannot use same email for create account.
 <li><b>Boundary conditions</b></li>
-●
+●Boundary conditions  is important for to descibe how the whole system can be started, what services have to be initializes first.
+Firstly,the server  should run. If a users register to  the application, the profile is created for users. After,users login to their profile and they start to buying or selling their equipments.
 </ol>
 </li>
 <li><b>Subsystem services</b></li>
