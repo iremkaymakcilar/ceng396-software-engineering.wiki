@@ -104,6 +104,7 @@ To store these data sets we decided to use a database system. Using database all
 </ol>
 </li>
 <li><b>Subsystem services</b></li>
+Control flow is not distributed within Minwin sytem. This means that there is one control. Control Serves request input like  create account wait for it, resume control when it arrives to server after be approved the (cloud)server create a place for new user.This request have to pass some gate to be an approved request. Gate means some obstacle which we include the server system such as at least one email could be in the sytem for one user. Other user cannot use same email for create account.
 </ol>
 <ul>
 <li><b>Glossary</b></li>
