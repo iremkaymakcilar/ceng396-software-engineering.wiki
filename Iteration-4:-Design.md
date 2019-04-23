@@ -107,6 +107,8 @@ Firstly,the server  should run. If a users register to  the application, the pro
 <li><b>Subsystem services</b></li>
 ●<b>Services of Mobile Application:</b>
 The main purpose of mobile application is thar provide basic function like creating new user , management services etc.
+●<b>Services of Network:</b> 
+The purpose of newtwork is that provides creating platform for subsytems to communicate each other. We need that communication for users can reach or manage their data
 </ol>
 <ul>
 <li><b>Glossary</b></li>
