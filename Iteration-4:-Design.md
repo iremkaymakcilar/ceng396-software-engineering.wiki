@@ -55,14 +55,14 @@ The goal of our application is to help users to sell or buy materials they neede
 <li>
 <a href="http://tinypic.com?ref=6qwnle" target="_blank"><img src="http://i66.tinypic.com/6qwnle.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
-* INTERFACE
+* INTERFACE:
 	Interface for the application differs for user types.For the common users, they will be able to register to system
 	login to the system, view items as well as add new items, view notifications and messages.For the admin, he/she will 
 	* MinWinUSER
 	* MinWinADMIN
 
 	see the reports regarding to new additions to the system, and will be able to do everything that users can.  
-* APPLICATION
+* APPLICATION:
 	Application Server contains the main application logic and handles all application operations between users and database.
 	* Admin Management:Manages admin information
 	* User Management:Manages user information.
@@ -70,7 +70,7 @@ The goal of our application is to help users to sell or buy materials they neede
 	* Chat Management:To send and receive messages
 	* Notifications
 
-* STORAGE
+* STORAGE:
 	It stores all necessary data such as users' information, chats' history, added items informations.
 	* UserStorage
 	* ItemStorage
