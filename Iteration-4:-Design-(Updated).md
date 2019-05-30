@@ -65,8 +65,8 @@ The goal of our website is to help users to sell or buy materials they needed. T
 	
 </li>
 <li>
- APPLICATION:
-	Application Server contains the main application logic and handles all application operations between users and database.
+ WEBSITE:
+	Website Server contains the main website logic and handles all website operations between users and database.
 
 *  Admin Management:Manages admin information
 *  User Management:Manages user information.
