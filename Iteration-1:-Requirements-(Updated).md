@@ -29,7 +29,7 @@ Users who reached an agreement, meet in a prearranged common place and exchange 
 
 <h3 id="feature-list">Feature List</h3>
 
-* **Registration System** <ul>In registration system you have to fill some necessary informations to use this program, such as name, surname, school, faculty and school email. For safety, you must verify your email address.
+* **Registration System** <ul>In registration system you have to fill some necessary informations to use this program, such as name, surname, school, faculty and school email.
 </ul>
 
 *  **Personalized Profile Page** <ul>The user can add a profile photo, change password and view some specific options.</ul>
