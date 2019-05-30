@@ -20,7 +20,7 @@ The purpose of this system is to create a website  for all university students t
 ●MinWin website is implemented by C# programming language.<br>
 ●C# programming language can be executable by using an Visual Studio.<br>
 <li><b>Interface</b></li>
-●We will use Visual Studios' default settings for designing the master page.
+●We create our own master page and we implement in Visual Studio, besides we use some Visual Studio`s default settings for designing UI.
 <li><b>Packaging</b></li>
 ●The packages that we will using, are Visual Studio 2017 and C# 7.3 version.
 <li><b>Legal</b></li>
