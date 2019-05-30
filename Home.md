@@ -11,7 +11,7 @@ Welcome to our CENG 396 Software Engineering course Project!
 * Damla Ebru Parlak    
 * Berkay Ekebaş        
 
-## Table of Contents:
+## Pages:
 
 <li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-1:-Requirements#vision-statement">Iteration 1: Requirements</a></li>
 <li><a href="https://github.com/iremkaymakcilar/ceng396-software-engineering/wiki/Iteration-2:-Design#vision-statement">Iteration 2: Design</a></li>
