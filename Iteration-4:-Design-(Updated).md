@@ -18,7 +18,7 @@ The purpose of this system is to create a website  for all university students t
 ●Any error detected by the user can be reported to developers using the report system.<br>
 <li><b>Implementation</b></li>
 ●MinWin website is implemented by C# programming language.<br>
-●C# programming language can be executable by using an Visual Android.<br>
+●C# programming language can be executable by using an Visual Studio.<br>
 <li><b>Interface</b></li>
 ●We will use Visual Studios' default settings for designing the master page.
 <li><b>Packaging</b></li>
