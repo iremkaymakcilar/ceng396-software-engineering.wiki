@@ -20,6 +20,7 @@ Object-Oriented Software Engineering Using UML, Patterns, and Java, Bernd Bruegg
 </ol>
 </li>
 <li><b>Current system</b></li>
+There is no system in place. We are developing a website by using C# and Asp.net for now. At the end of project we will buy domain adress and our website will start their journey
 <li><b>Proposed system</b></li>
 <ol>
 <li><b>Overview</b></li>
