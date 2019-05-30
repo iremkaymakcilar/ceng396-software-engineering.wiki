@@ -90,20 +90,13 @@ Our website is an online shop especially developed for university students. Thes
 
 <h3 id="architecture">Architecture</h3>
 
-In this project we planned to use Flutter. Flutter is an open source mobile development framework created by Google. In this framework we use Dark language which can compile to run on both Android and IOS.
-
+In this project we planned to use ASP.NET. ASP.NET is an open-source server-side web application framework designed for web development to produce dynamic web pages. It was developed by Microsoft to allow programmers to build dynamic web sites, web applications and web services.
 <h3>Backend : </h3>
 
-* Dart
+* C#
 
 <h3>Frontend: </h3>
 
-* Flutter
+* Visual Studio
 
-* Android Studio
 
-<h3>Deployment: </h3>
-
-* Google Play Store
-
-* App Store
