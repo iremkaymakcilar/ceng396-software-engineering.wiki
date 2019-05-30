@@ -11,7 +11,7 @@ This website will provide students to meet with other students that will help st
 <li><b>Definitions, acronyms, and abbreviations</b></li>
 <b>Sign Up:</b> The user will be able to create a profile for selling or buying necessary products.<br>
 <b>Log In:</b> The user will be able to enter the website with an account which was created before.<br>
-<b>Home Page:</b> In the home page the user will be able to see recently added produtcs that are closer to user as in same university or same city.<br>
+<b>Home Page:</b> In the home page the user will be able to see recently added produtcs.<br>
 <b>Profile:</b> The user will be able to create a profile or edit the profile that is already created.<br>
 <b>Message:</b> The users can communicate with each other about anything.<br>
 <li><b>References</b></li>
