@@ -33,8 +33,7 @@ We use Dart programming language with using Flutter in Android Studio. By using 
 <li><b>Non functional requirements</b></li>
 <ol>
 <li><b>Usability</b></li>
-MinWin can be used in both mobile platforms (Android and IOS).<br>
-MinWin will be an understandable, fast and smooth application. <br>
+MinWin will be an understandable, fast and smooth website . <br>
 <li><b>Reliability</b></li>
 We progressively test the MinWin codes during the development of the website . <br>
 After the MinWin website is completed, the users can test our website and they will be able to give us feedbacks.<br>
