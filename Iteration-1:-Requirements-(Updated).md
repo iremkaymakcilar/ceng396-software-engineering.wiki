@@ -36,8 +36,7 @@ Users who reached an agreement, meet in a prearranged common place and exchange 
 
 *  **Suggest System** <ul>Suggest systems' first aim is to show items which are recently uploaded to the website by students who are in the same university.</ul>
 
-* **Filtering the search** <ul>The user can search for a specific item by filtering, in order to restrict their search for
-certain properties of an item. For example the user can clarify the school of the sellers' or if the seller is open to exchange of items whether or not. </ul>
+* **Filtering the search** <ul>The user can search for a specific item by filtering,This situation gain time for user </ul>
 
 * **Adding new item** <ul>The user can add item to website with image of the product, its' information and description thus the purchaser can get some information before buying the product. </ul>
 
