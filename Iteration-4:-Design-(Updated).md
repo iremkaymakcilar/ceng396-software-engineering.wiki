@@ -33,6 +33,7 @@ The purpose of this system is to create a website  for all university students t
 <b>Profile:</b> The user will be able to create a profile or edit the profile that is already created.<br>
 <b>Message:</b> The users can communicate with each other about anything.<br>
 <li><b>References</b></li>
+Object-Oriented Software Engineering Using UML, Patterns, and Java, Bernd Bruegge and Allen H. Dutoit (Third Edition).
 </a><br>
 <li><b>Overview</b></li>
 ●MinWin is an website for students to use.<br>
