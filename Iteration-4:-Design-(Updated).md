@@ -24,7 +24,8 @@ The purpose of this system is to create a website  for all university students t
 <li><b>Packaging</b></li>
 ●The packages that we will using, are Visual Studio 2017 and C# 7.3 version.
 <li><b>Legal</b></li>
-●Users need to accept Google Developer Distribution Agreement and Apple Developer Distribution Agreement for uploading our application in these platforms.
+●Users need to accept some agreement which is prepared by us.<br>
+ We need to accept cloud database`s purchase contract.
 </ol>
 <li><b>Definitions, acronyms, and abbreviations</b></li>
 <b>Sign Up:</b> The user will be able to create a profile for selling or buying necessary products.<br>
