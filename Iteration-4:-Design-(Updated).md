@@ -33,11 +33,7 @@ The purpose of this system is to create a website  for all university students t
 <b>Profile:</b> The user will be able to create a profile or edit the profile that is already created.<br>
 <b>Message:</b> The users can communicate with each other about anything.<br>
 <li><b>References</b></li>
-<a href="https://www.youtube.com/watch?v=5rtujDjt50I&list=PLlxmoA0rQ-LyHW9voBdNo4gEEIh0SjG-q" target="_blank">Dart Tutorial</a><br>
-<a href="https://flutter.dev/docs/development/ui/widgets" target="_blank">Flutters' Official Documentation</a><br>
-<a href="https://www.udemy.com/learn-flutter-dart-to-build-ios-android-apps/" target="_blank">Flutter Tutorial in Udemy I</a><br>
-<a href="https://www.udemy.com/flutter-dart-the-complete-flutter-app-development-course/" target="_blank">Flutter Tutorial in Udemy II</a><br>
-<a href="https://www.udemy.com/dart-and-flutter-the-complete-developers-guide/" target="_blank">Flutter Tutorial in Udemy III</a><br>
+</a><br>
 <li><b>Overview</b></li>
 ●MinWin is an website for students to use.<br>
 ●Main goal of the website is to help students to sell or buy materials they needed.
