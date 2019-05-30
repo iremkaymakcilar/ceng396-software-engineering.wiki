@@ -3,14 +3,14 @@
 <li><b>Introduction</b>
 <ol>
 <li><b>Purpose of the system</b></li>
-The purpose of this system is to create a mobile application for all university students to be able to buy or sell necessary equipments, notes, books etc. The purchaser will be able to buy needed materials for a reasonable price or exchange goods with each other.
+The purpose of this system is to create a website  for all university students to be able to buy or sell necessary equipments, notes, books etc. The purchaser will be able to buy needed materials for a reasonable price or exchange goods with each other.
 <li><b>Scope of the system</b></li>
 This system provides access to needed materials easier than before, since the system provides recommendations to users using users information. 
 <li><b>Objectives and success criteria of the project</b></li>
-This application will provide students to meet with other students that will help students to expand their networks. Another important criteria in this application is that the buyer can buy materials cheaper than it used to be, and the seller won't have to keep old materials, instead seler can earn money from it.
+This website will provide students to meet with other students that will help students to expand their networks. Another important criteria in this website is that the buyer can buy materials cheaper than it used to be, and the seller won't have to keep old materials, instead seler can earn money from it.
 <li><b>Definitions, acronyms, and abbreviations</b></li>
 <b>Sign Up:</b> The user will be able to create a profile for selling or buying necessary products.<br>
-<b>Log In:</b> The user will be able to enter the application with an account which was created before.<br>
+<b>Log In:</b> The user will be able to enter the website with an account which was created before.<br>
 <b>Home Page:</b> In the home page the user will be able to see recently added produtcs that are closer to user as in same university or same city.<br>
 <b>Profile:</b> The user will be able to create a profile or edit the profile that is already created.<br>
 <b>Message:</b> The users can communicate with each other about anything.<br>
@@ -36,19 +36,18 @@ We use Dart programming language with using Flutter in Android Studio. By using 
 MinWin can be used in both mobile platforms (Android and IOS).<br>
 MinWin will be an understandable, fast and smooth application. <br>
 <li><b>Reliability</b></li>
-We progressively test the MinWin codes during the development of the application. <br>
-After the MinWin application is completed, the users can test our application and they will be able to give us feedbacks.<br>
+We progressively test the MinWin codes during the development of the website . <br>
+After the MinWin website is completed, the users can test our website and they will be able to give us feedbacks.<br>
 <li><b>Performance</b></li>
 The users can easily add new products, delete and edit their existing products. <br>
 The users will be able to add new informations to their profile, or remove any information that they want.<br> 
 <li><b>Supportability</b></li>
-MinWin can run both in Android and IOS.<br>
 Any error detected by the user can be reported to developers using the report system.<br>
 <li><b>Implementation</b></li>
-MinWin application is implemented by Dart programming language.<br>
-Dart programming language can be executable by using an Android.<br>
+MinWin website is implemented by C# programming language.<br>
+C# programming language can be executable by using an Visual Studio.<br>
 <li><b>Interface</b></li>
-We will use Android Studios' default settings for designing the master page.
+We will use Visual Studios' default settings for designing the master page.
 <li><b>Packaging</b></li>
 The packages that we will using, are in Android Studio which is in version 3.3.2. Flutter for Windows 1.2.1 version.
 <li><b>Legal</b></li>
@@ -77,7 +76,7 @@ User presses "Camera" icon.
 User takes photos of the product.
 User inputs asked data to necessary fields.
 User presses the button which sends the product to Admin before it is published.
-Admin decides whether the product is appropriate for this applicaton or not.
+Admin decides whether the product is appropriate for this website or not.
 According to the result the product will published.
 
 <li><b>Use case model</b></li>
@@ -85,7 +84,7 @@ According to the result the product will published.
 <li><b>Object model</b></li>
 <li><b>Dynamic model</b></li>
 <li><b>User interface—navigational patand screen mock-ups</b></li><br>
-This section contains the video of our application.<br>
+This section contains the video of our website .<br>
 
 [![MinWin](https://user-images.githubusercontent.com/48918029/55682824-19ac9d80-5941-11e9-8fed-455610ca1fc0.jpg)](https://www.youtube.com/watch?v=8jLmF1eIQo0)
 
