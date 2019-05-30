@@ -39,7 +39,7 @@ After the MinWin website is completed, the users can test our website and they w
 The users can easily add new products, delete and edit their existing products. <br>
 The users will be able to add new informations to their profile, or remove any information that they want.<br> 
 <li><b>Supportability</b></li>
-Any error detected by the user can be reported to developers using the report system.<br>
+If any error detected by the user, user can send message to Admin about the error.<br>
 <li><b>Implementation</b></li>
 MinWin website is implemented by C# programming language.<br>
 C# programming language can be executable by using an Visual Studio.<br>
