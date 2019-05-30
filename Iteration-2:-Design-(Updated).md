@@ -27,9 +27,9 @@
 
 <h3 id="vision-statement">Vision Statement</h3>
 
-Our aim is to create a mobile application for all university students but mostly the students with limited budget. The applications' main goal is selling and purchasing necessary goods for students needs in the process of their edicational life.
-Most of the purchased materials are thrown aside without using properly. With this app, the seller will be able to sell goods that has remain unsold, and the students will be able to buy their needs for cheaper price.
-Users who reached an agreement, meet in a prearranged common place and exchange the goods. The users can use message feature of the application to interract with each other. This way, the students in the same university will be in touch with one another.
+Our aim is to create a website for all university students but mostly the students with limited budget. The websites' main goal is selling and purchasing necessary goods for students needs in the process of their edicational life.
+Most of the purchased materials are thrown aside without using properly. With this website, the seller will be able to sell goods that has remain unsold, and the students will be able to buy their needs for cheaper price.
+Users who reached an agreement, meet in a prearranged common place and exchange the goods. The users can use message feature of the website to interract with each other. This way, the students in the same university will be in touch with one another.
 
 <h3 id="feature-list">Feature List</h3>
 
@@ -43,13 +43,13 @@ Users who reached an agreement, meet in a prearranged common place and exchange 
 * **Filtering the search** <ul>The user can search for a specific item by filtering, in order to restrict their search for
 certain properties of an item. For example the user can clarify the school of the sellers' or if the seller is open to exchange of items whether or not. </ul>
 
-* **Adding new item** <ul>The user can add item to app with image of the product, its' information and description thus the purchaser can get some information before buying the product. </ul>
+* **Adding new item** <ul>The user can add item to website with image of the product, its' information and description thus the purchaser can get some information before buying the product. </ul>
 
 * **Messaging Panel** <ul>The seller and the purchaser can communicate each other through this panel and also the users can have information about the message sent date and time.<ul>
 
 <h3 id="domain-analysis">Domain Analysis</h3>
 
-Our application is an online shopping application especially developed for university students. These students can be from any university, faculty or department. While using this application, the users will be able to both buy and sell the necessary goods for their school and personal lives.Also, buying items sold by other students will be financially profitable for students who have a limited budget. By searching they will find what they're looking for among the specific categories (the type of item, exchangeable items , sellers’ school,etc.).Users will be able to skim over the newly added items and even bargain with the sellers via message panel.When they sign up they need to enter the required informations. With this information in mind, the application will show the products that are suitable for the user on the homepage.
+Our website is an online shopping website especially developed for university students. These students can be from any university, faculty or department. While using this website , the users will be able to both buy and sell the necessary goods for their school and personal lives.Also, buying items sold by other students will be financially profitable for students who have a limited budget. By searching they will find what they're looking for among the specific categories (the type of item, exchangeable items , sellers’ school,etc.).Users will be able to skim over the newly added items and even bargain with the sellers via message panel.When they sign up they need to enter the required informations. With this information in mind, the website will show the products that are suitable for the user on the homepage.
 
 <h3 id="uml">UML Use Case Diagram</h3>
 
@@ -75,7 +75,7 @@ Our application is an online shopping application especially developed for unive
 <h3 id="use-cases">Key Use Cases</h3>
 
 **Record**
-* User registers to the application
+* User registers to the website 
 * User creater a new profile
 * User can develop its profile
 * User can edit or delete information
