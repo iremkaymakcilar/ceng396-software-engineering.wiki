@@ -44,7 +44,7 @@ C# programming language can be executable by using an Visual Studio.<br>
 <li><b>Interface</b></li>
 We will use Visual Studios' default settings for designing the master page.
 <li><b>Packaging</b></li>
-The packages that we will using, are in Android Studio which is in version 3.3.2. Flutter for Windows 1.2.1 version.
+The packages that we will using, are Visual Studio 2017 and C# 7.3 version.
 <li><b>Legal</b></li>
 Users need to accept Google Developer Distribution Agreement and Apple Developer Distribution Agreement for uploading our application in these platforms.
 </ol>
