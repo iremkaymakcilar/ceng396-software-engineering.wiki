@@ -41,7 +41,7 @@ certain properties of an item. For example the user can clarify the school of th
 
 * **Adding new item** <ul>The user can add item to website with image of the product, its' information and description thus the purchaser can get some information before buying the product. </ul>
 
-* **Messaging Panel** <ul>The seller and the purchaser can communicate each other through this panel and also the users can have information about the message sent date and time.<ul>
+* **Messaging Panel** <ul>The seller and the purchaser can communicate each other through this panel .<ul>
 
 <h3 id="domain-analysis">Domain Analysis</h3>
 
