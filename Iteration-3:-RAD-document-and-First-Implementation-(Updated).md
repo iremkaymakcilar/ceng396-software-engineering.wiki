@@ -22,7 +22,7 @@ This website will provide students to meet with other students that will help st
 <li><b>Proposed system</b></li>
 <ol>
 <li><b>Overview</b></li>
-We use Dart programming language with using Flutter in Android Studio. By using Dart programming language, we gain more options for 2D mobil applications. Also Dart programming language can work both in Android and IOS systems.
+We use C# programming language in Visual Studio.
 <li><b>Functional requirements</b></li>
 <i>The user</i> should be able to create new profile, login to the system, sell items, purchase items, search for items with specific qualities and message other users.(Note that the user can be both seller and purchaser.)<br>
 <i>Admin</i> should be able to login the system, manage and review the items which were uploaded by users, ban the users that were reported and message other users  .<br>
