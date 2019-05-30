@@ -15,7 +15,7 @@ This website will provide students to meet with other students that will help st
 <b>Profile:</b> The user will be able to create a profile or edit the profile that is already created.<br>
 <b>Message:</b> The users can communicate with each other about anything.<br>
 <li><b>References</b></li>
-III</a><br>
+</a><br>
 </ol>
 </li>
 <li><b>Current system</b></li>
