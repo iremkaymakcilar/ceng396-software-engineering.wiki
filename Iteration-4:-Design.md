@@ -93,7 +93,7 @@ MinWin stores three type of objects.<br>
 which is the information that the user enters into the system at first. Other than the user only admin can see these. This
 data set needs to be well defined, it can be changed later on but frequent changes should be avoided and managed by USERMANAGEMENT.<br>
 ● Secondly all the items' information that are created later on by the users when adding new item to the system this set is managed by ITEMMANAGEMENT.<br>
-● Lastly chat history that are created while chatting between the users and stored during it which is managed by CHATMANAGEMENT.<br>
+● Lastly message box that are created if someone want to send message to someone and we stored this data in our database. This situation is controlled by MESSAGEMANAGEMENT.<br>
 To store these data sets we decided to use a database system. Using database allows us to perform complex queries on data sets and provide more flexibility. Admin will be able to handle data storage problems.<br>
 <li><b>Access control and security</b></li>
 ● There are no security issues in this application. We are keeping personal informations of users private.
